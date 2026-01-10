@@ -3,7 +3,7 @@ spring:
     driver-class-name: org.h2.Driver
     url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;
     username: sa
-    password: '{cipher}5a6f31d6217e5e552e4266dbb97f82eb7fe897e92bfdccb8d0be5afed67fede9'
+    password: '{cipher}5a6f31d6217e5e552e4266dbb97f82eb7fe897e92bfdccb8d0be5afed67fede9_wrong'
 
 # app:
 #   payment:
