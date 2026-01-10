@@ -3,7 +3,7 @@ spring:
     driver-class-name: org.h2.Driver
     url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;
     username: sa
-    password: '{cipher}5a6f31d6217e5e552e4266dbb97f82eb7fe897e92bfdccb8d0be5afed67fede9_wrong'
+    password: '{cipher}AYAGM9AKSsk0eUkbnHiapZ+L9xxinjRAdnn1XNmM7itmRmmHscpGkT24siBXq1USqgxglfobCGEOoDji5GdTYrMcpdmXGTglgz2ROU7Lm1IzK8/ATSIwRJmooYUXg1O+hHPWEmlyDWb/1tTuwNp+nJWr5FaHz+Q4xKM5PJ2QXLdFa459/FOmI9GR/+CcAoJma+UoPXA2Tb8PAW4eqsw0fJlPiJAQoLoS4wQZCpYFOsHg2iFUwLH2Buy0bjQBZVR+A1WuO6G4VPak9LKLm5y4DN2uLcbiPreZZxc2UKYz+OaVRvm8/YL4ReLdjZcpDed4QgXOG36IVDrJQgSjBHLHIXNcg+cw2w5ajoJjqPKqCRsxsXA8FKj7AiT6SQ2k+cJLZ0Zc3sSWPqtBF8osUi+Ds2yrdSj9CbJA1P2t0CEOTT1uyjwtxcUcyOnPqlGnPztrcqCgv0PFDRulFXg9PqZYf9Spx9tc06pYos6nFtwjjz1zK22yzYYOIQt3fjrOUYpGLCinDm95fjPaKZRzIsu8veYppEnRQNmBC2vfyP3os3NThg=='
 
 # app:
 #   payment:
