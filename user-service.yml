@@ -6,4 +6,4 @@ spring:
     password: '{cipher}AYAGM9AKSsk0eUkbnHiapZ+L9xxinjRAdnn1XNmM7itmRmmHscpGkT24siBXq1USqgxglfobCGEOoDji5GdTYrMcpdmXGTglgz2ROU7Lm1IzK8/ATSIwRJmooYUXg1O+hHPWEmlyDWb/1tTuwNp+nJWr5FaHz+Q4xKM5PJ2QXLdFa459/FOmI9GR/+CcAoJma+UoPXA2Tb8PAW4eqsw0fJlPiJAQoLoS4wQZCpYFOsHg2iFUwLH2Buy0bjQBZVR+A1WuO6G4VPak9LKLm5y4DN2uLcbiPreZZxc2UKYz+OaVRvm8/YL4ReLdjZcpDed4QgXOG36IVDrJQgSjBHLHIXNcg+cw2w5ajoJjqPKqCRsxsXA8FKj7AiT6SQ2k+cJLZ0Zc3sSWPqtBF8osUi+Ds2yrdSj9CbJA1P2t0CEOTT1uyjwtxcUcyOnPqlGnPztrcqCgv0PFDRulFXg9PqZYf9Spx9tc06pYos6nFtwjjz1zK22yzYYOIQt3fjrOUYpGLCinDm95fjPaKZRzIsu8veYppEnRQNmBC2vfyP3os3NThg=='
 
 order_service:
-  url: http://127.0.0.1:8000/order-service/%s/order_service
+  url: http://127.0.0.1:8000/order-service/%s/orders
